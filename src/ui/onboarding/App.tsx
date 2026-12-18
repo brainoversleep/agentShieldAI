@@ -45,7 +45,7 @@ export function App() {
         {[
           ['Leak prevention', 'Before you send a message on ChatGPT or Gemini, AgentShield checks it for API keys, passwords, card numbers and IDs, and lets you redact them in one click.'],
           ['Prompt-injection scanner', 'Click the toolbar icon, then "Scan current page" to find hidden or malicious instructions aimed at AI assistants, and see exactly where they are.'],
-          ['Private by design', 'Every check runs on your device. No accounts, no cloud, no tracking. History stores counts, never content.'],
+          ['Private by design', 'Every built-in check runs on your device. No accounts, no tracking. History stores counts, never content. An AI second opinion is available only if you turn it on.'],
         ].map(([t, d], i) => (
           <Card key={t} className="p-5">
             <div className="mb-3 grid h-8 w-8 place-items-center rounded-lg bg-indigo-500/15 text-[14px] font-semibold text-indigo-300">{i + 1}</div>
