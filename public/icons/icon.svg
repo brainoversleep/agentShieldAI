@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AgentShield AI">
+  <defs>
+    <linearGradient id="g" x1="0.3" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <mask id="m"><rect width="128" height="128" fill="#fff"/><path d="M104.00 1.00 L110.36 17.64 L127.00 24.00 L110.36 30.36 L104.00 47.00 L97.64 30.36 L81.00 24.00 L97.64 17.64 Z" fill="#000"/></mask>
+  </defs>
+  <g mask="url(#m)">
+    <path d="M64 6 C80 15 96 19 112 20 L112 58 C112 89 92 110 64 122 C36 110 16 89 16 58 L16 20 C32 19 48 15 64 6 Z" fill="url(#g)" stroke="#312E81" stroke-width="4.4" stroke-linejoin="round" paint-order="stroke"/>
+    <path d="M40 64 L57 81 L89 47" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M104.00 7.00 L107.89 20.11 L121.00 24.00 L107.89 27.89 L104.00 41.00 L100.11 27.89 L87.00 24.00 L100.11 20.11 Z" fill="#22D3EE"/>
+</svg>

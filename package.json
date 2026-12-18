@@ -1,0 +1,42 @@
+{
+  "name": "agentshield-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgentShield AI: the trust and security layer for AI-powered browsing. Detects prompt injection and stops secret/PII leaks into AI chats, 100% locally.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "icons": "node scripts/generate-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node scripts/build.mjs && node scripts/verify-dist.mjs",
+    "verify": "node scripts/verify-dist.mjs",
+    "test": "vitest run tests",
+    "eval": "vitest run eval --reporter=verbose",
+    "test:e2e": "npm run build && playwright test",
+    "check": "npm run test && npm run eval && npm run test:e2e && npm audit --omit=dev",
+    "package": "npm run build && node scripts/package.mjs",
+    "bench:llm": "node scripts/bench-llm.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.22.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/chrome": "0.3.10",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "esbuild": "0.28.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
